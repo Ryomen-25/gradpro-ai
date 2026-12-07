@@ -1,0 +1,9 @@
+demographics_clean:
+https://www.kaggle.com/datasets/nguyenvy/nhanes-19882018?select=demographics_clean.csv
+
+
+questionnaire_clean:
+https://www.kaggle.com/datasets/nguyenvy/nhanes-19882018?select=questionnaire_clean.csv
+
+response_clean:
+https://www.kaggle.com/datasets/nguyenvy/nhanes-19882018?select=response_clean.csv
